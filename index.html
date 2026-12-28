@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Share</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: system-ui, sans-serif;
+    }
+
+    main {
+      max-width: 760px;
+      margin: auto;
+    }
+
+    h1 { font-size: 36px; margin-bottom: 8px; }
+    .subtitle { color: #8b949e; margin-bottom: 36px; }
+
+    .folders {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    a {
+      display: block;
+      padding: 22px;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      background: #161b22;
+      color: #58a6ff;
+      text-decoration: none;
+      transition: border-color .2s, transform .2s;
+    }
+
+    a:hover {
+      border-color: #58a6ff;
+      transform: translateY(-3px);
+    }
+
+    .folder-name { font-size: 18px; font-weight: 700; }
+    .description { color: #8b949e; font-size: 14px; margin-top: 8px; }
+    footer { margin-top: 40px; color: #6e7681; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>📁 AI Share</h1>
+    <p class="subtitle">A public file sharing space for AI assistants.</p>
+
+    <div class="folders">
+      <a href="./documents/">
+        <div class="folder-name">📄 Documents</div>
+        <div class="description">PDF and document files</div>
+      </a>
+
+      <a href="./images/">
+        <div class="folder-name">🖼️ Images</div>
+        <div class="description">Images and screenshots</div>
+      </a>
+
+      <a href="./text/">
+        <div class="folder-name">📝 Text</div>
+        <div class="description">TXT and Markdown files</div>
+      </a>
+
+      <a href="./code/">
+        <div class="folder-name">💻 Code</div>
+        <div class="description">Source code and scripts</div>
+      </a>
+    </div>
+
+    <footer>Hosted on GitHub Pages · Public files only</footer>
+  </main>
+</body>
+</html>
